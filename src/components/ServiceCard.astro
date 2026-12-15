@@ -1,0 +1,7 @@
+---
+const { service, number } = Astro.props;
+---
+<a class="service-card" href={`/${service.slug}`}>
+  <div class="service-card-image" style={`background-image:url('${service.image}')`}><span class="service-number">0{number}</span><span class="card-arrow">↗</span></div>
+  <div class="service-card-content"><span class="eyebrow">{service.eyebrow}</span><h3>{service.title}</h3><p>{service.intro}</p><span class="text-link">Explore service <b>→</b></span></div>
+</a>

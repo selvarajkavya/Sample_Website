@@ -1,0 +1,50 @@
+---
+import '../styles/global.css';
+const { title = 'DIGI ENG & CONS PTE LTD | WORK SAFE.', description = 'Engineering safety, building confidence. Practical engineering solutions in fall protection, electrical works and land surveying.' } = Astro.props;
+const path = Astro.url.pathname;
+const links = [
+  { href: '/', label: 'Home' }, { href: '/about', label: 'About' },
+  { href: '/fall-protection-systems', label: 'Fall Protection' },
+  { href: '/electrical-works', label: 'Electrical Works' },
+  { href: '/land-surveying', label: 'Land Surveying' },
+  { href: '/why-choose-us', label: 'Why DIGI' }, { href: '/contact', label: 'Contact' }
+];
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#101d2b" />
+    <title>{title}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="DIGI home"><span class="brand-mark">D</span><span><strong>DIGI</strong><small>ENG & CONS PTE LTD</small></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <nav class="nav-links" aria-label="Main navigation">
+        {links.map((link) => <a href={link.href} class:list={{ active: path === link.href }}>{link.label}</a>)}
+      </nav>
+      <a class="header-cta" href="/contact">Let's talk <span>↗</span></a>
+    </header>
+    <main><slot /></main>
+    <footer class="footer">
+      <div class="footer-top">
+        <div><a class="brand brand-light" href="/"><span class="brand-mark">D</span><span><strong>DIGI</strong><small>ENG & CONS PTE LTD</small></span></a><p class="footer-motto">WORK SAFE.</p><p class="muted">Engineering Safety. Building Confidence.</p></div>
+        <div><h4>Explore</h4><a href="/about">About us</a><a href="/why-choose-us">Why choose us</a><a href="/contact">Contact</a></div>
+        <div><h4>Our services</h4><a href="/fall-protection-systems">Fall protection systems</a><a href="/electrical-works">Electrical works</a><a href="/land-surveying">Land surveying</a></div>
+        <div><h4>Get in touch</h4><p class="muted">Have a project in mind? Talk to our team about your requirements.</p><a class="footer-link" href="/contact">Contact our team ↗</a></div>
+      </div>
+      <div class="footer-bottom"><span>© {new Date().getFullYear()} DIGI ENG & CONS PTE LTD. All rights reserved.</span><span>WORK SAFE. EVERY DAY.</span></div>
+    </footer>
+    <script>
+      const toggle = document.querySelector('.menu-toggle');
+      const nav = document.querySelector('.nav-links');
+      toggle?.addEventListener('click', () => { const open = nav.classList.toggle('is-open'); toggle.setAttribute('aria-expanded', String(open)); });
+    </script>
+  </body>
+</html>

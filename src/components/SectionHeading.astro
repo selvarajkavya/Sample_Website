@@ -1,0 +1,8 @@
+---
+const { kicker, title, text, light = false } = Astro.props;
+---
+<div class:list={['section-heading', { 'section-heading-light': light }]}>
+  {kicker && <span class="eyebrow">{kicker}</span>}
+  <h2>{title}</h2>
+  {text && <p>{text}</p>}
+</div>

@@ -1,0 +1,6 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { services } from '../data.js';
+const service = services[2];
+---
+<BaseLayout title="Land Surveying | DIGI ENG & CONS"><section class="page-hero"><span class="eyebrow">Our services / 03</span><h1>Land surveying.</h1><div class="breadcrumb">HOME / SERVICES / LAND SURVEYING</div></section><section class="section"><div class="service-detail-grid"><div class="content-copy"><span class="eyebrow">{service.eyebrow}</span><h2>{service.headline}</h2><p>{service.intro}</p><p>{service.description}</p><h3>Our services</h3><div class="process-list">{service.items.map((item,i)=><div class="process-item"><span>0{i+1}</span><div><h3>{item[0]}</h3><p>{item[1]}</p></div></div>)}</div><p>Accurate surveying. Better planning. Safer construction.</p></div><div class="service-detail-image" style={`background-image:url('${service.image}')`}></div></div><p class="notice">Please confirm that the final service list reflects the company's actual surveying equipment, capabilities and professional qualifications.</p></section><section class="cta-band"><div><h2>Looking for reliable site measurements?</h2><p>Let's discuss your surveying requirements.</p></div><a class="button" href="/contact">CONTACT US ↗</a></section></BaseLayout>

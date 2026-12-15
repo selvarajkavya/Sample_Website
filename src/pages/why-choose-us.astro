@@ -1,0 +1,13 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SectionHeading from '../components/SectionHeading.astro';
+const reasons = [
+['Established experience','Established in 2012, with experience in the construction and engineering industry.'],
+['Safety-focused approach','We place workplace safety at the centre of our engineering activities and project execution.'],
+['Practical engineering solutions','We aim to provide solutions that are technically appropriate, user-friendly and cost-effective.'],
+['Quality workmanship','We emphasise proper installation methods, suitable equipment and responsible workmanship.'],
+['Customer support','We support customers throughout the project lifecycle, including after-sales assistance and preventive maintenance where applicable.'],
+['Commitment to excellence','We continuously strive to improve our services and build long-term relationships with our customers.']
+];
+---
+<BaseLayout title="Why Choose DIGI | DIGI ENG & CONS"><section class="page-hero"><span class="eyebrow">Why DIGI</span><h1>Reliable people.<br />Responsible engineering.</h1><div class="breadcrumb">HOME / WHY CHOOSE US</div></section><section class="section"><SectionHeading kicker="The DIGI difference" title="Why choose DIGI ENG & CONS?" text="We combine experience, practical engineering and a commitment to safety to support our customers' project needs."/><div class="why-grid">{reasons.map((reason,i)=><div class="why-item"><span class="eyebrow">0{i+1} / OUR VALUE</span><h3>{reason[0]}</h3><p>{reason[1]}</p></div>)}</div></section><section class="section section-dark"><SectionHeading light kicker="Our promise" title="WORK SAFE. EVERY DAY." text="We are committed to supporting safer working environments through responsible engineering practices and dependable service."/></section><section class="cta-band"><div><h2>Let's work together.</h2><p>Get in touch to discuss your next project.</p></div><a class="button" href="/contact">CONTACT US ↗</a></section></BaseLayout>

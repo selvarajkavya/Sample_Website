@@ -1,0 +1,6 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { services } from '../data.js';
+const service = services[0];
+---
+<BaseLayout title="Fall Protection Systems | DIGI ENG & CONS"><section class="page-hero"><span class="eyebrow">Our services / 01</span><h1>Fall protection systems.</h1><div class="breadcrumb">HOME / SERVICES / FALL PROTECTION SYSTEMS</div></section><section class="section"><div class="service-detail-grid"><div class="content-copy"><span class="eyebrow">{service.eyebrow}</span><h2>{service.headline}</h2><p>{service.intro}</p><p>{service.description}</p><h3>Our services</h3><div class="process-list">{service.items.map((item,i)=><div class="process-item"><span>0{i+1}</span><div><h3>{item[0]}</h3><p>{item[1]}</p></div></div>)}</div></div><div class="service-detail-image" style={`background-image:url('${service.image}')`}></div></div></section><section class="cta-band"><div><h2>Need a safer solution for working at height?</h2><p>Talk to our team about your project requirements.</p></div><a class="button" href="/contact">CONTACT US ↗</a></section></BaseLayout>
