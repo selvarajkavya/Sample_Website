@@ -1,4 +1,4 @@
-# DIGI ENG & CONS PTE LTD — Static Website
+# DIGI ENG & CONS PTE LTD — Static Websites
 
 A responsive, multi-page static company website built with Astro and Tailwind CSS. It has no backend and no database.
 
