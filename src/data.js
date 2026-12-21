@@ -11,7 +11,7 @@ export const services = [
   {
     slug: 'fall-protection-systems', title: 'Fall Protection Systems', eyebrow: 'Safety at height',
     headline: 'Creating safer working environments at height',
-    image: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1500&q=85',
+    image: '/images/fall-roofline-installation.jpeg',
     intro: 'We provide fall protection solutions designed to improve workplace safety and protect workers operating at height.',
     description: 'From initial site assessment and engineering design to supply, installation, testing, training and periodic maintenance, we support the complete process.',
     items: [
@@ -26,7 +26,7 @@ export const services = [
   {
     slug: 'electrical-works', title: 'Electrical Works', eyebrow: 'Reliable electrical solutions',
     headline: 'Professional workmanship. Dependable performance.',
-    image: 'https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1500&q=85',
+    image: '/images/electrical-technician.jpeg',
     intro: 'DIGI ENG & CONS PTE LTD provides electrical installation and engineering services for construction, commercial and industrial projects.',
     description: 'We understand that electrical systems are essential to the safe and efficient operation of buildings and industrial facilities. Our approach focuses on proper planning, quality workmanship and reliable installation practices.',
     items: [
