@@ -1,7 +1,7 @@
 ---
 import '../styles/global.css';
 const { title = 'DIGI ENG & CONS PTE LTD | WORK SAFE.', description = 'Engineering safety, building confidence. Practical engineering solutions in fall protection, electrical works and land surveying.' } = Astro.props;
-const path = Astro.url.pathname;
+const path = Astro.url.pathname.replace(/\/+$/, '') || '/';
 const links = [
   { href: '/', label: 'Home' }, { href: '/about', label: 'About' },
   { href: '/fall-protection-systems', label: 'Fall Protection' },
