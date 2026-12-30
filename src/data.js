@@ -26,7 +26,7 @@ export const services = [
   {
     slug: 'electrical-works', title: 'Electrical Works', eyebrow: 'Reliable electrical solutions',
     headline: 'Professional workmanship. Dependable performance.',
-    image: '/images/electrical-technician.jpeg',
+    image: '/images/electrical-cables.png',
     intro: 'DIGI ENG & CONS PTE LTD provides electrical installation and engineering services for construction, commercial and industrial projects.',
     description: 'We understand that electrical systems are essential to the safe and efficient operation of buildings and industrial facilities. Our approach focuses on proper planning, quality workmanship and reliable installation practices.',
     items: [
@@ -41,7 +41,7 @@ export const services = [
   {
     slug: 'land-surveying', title: 'Land Surveying', eyebrow: 'Accurate measurements',
     headline: 'Reliable project planning starts with accurate data',
-    image: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1500&q=85',
+    image: '/images/land-survey-site.png',
     intro: 'We provide land surveying and site measurement services to support construction and engineering projects.',
     description: 'Using appropriate surveying equipment and practical field experience, we aim to deliver reliable measurement data to support project requirements.',
     items: [
